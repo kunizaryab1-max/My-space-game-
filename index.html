@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Zaryab Space Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">Score: <span id="score">0</span></div>
+    
+    <div id="login-modal">
+        <div class="modal-content">
+            <img src="zaryab.jpg" alt="Profile" class="profile-img">
+            <h2>🚀 SPACE MISSION</h2>
+            <p>Enter your name to join the adventure</p>
+            <input type="text" id="player-name-input" placeholder="Enter Name..." maxlength="15">
+            <button id="start-game-btn">START MISSION</button>
+        </div>
+    </div>
+
+    <div id="msg"></div>
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

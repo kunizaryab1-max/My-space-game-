@@ -1,0 +1,72 @@
+body { 
+    margin: 0; 
+    background: #000; 
+    overflow: hidden; 
+    color: white; 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    touch-action: none; 
+}
+
+canvas { 
+    display: block; 
+    background: radial-gradient(circle, #001529 0%, #000000 100%); 
+}
+
+#ui { 
+    position: absolute; 
+    top: 20px; 
+    left: 20px; 
+    font-size: 24px; 
+    font-weight: bold;
+    color: #00ffcc;
+    text-shadow: 0 0 10px rgba(0,255,204,0.5);
+    z-index: 10;
+}
+
+/* --- Stylish Login Modal --- */
+#login-modal {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 2000;
+    backdrop-filter: blur(10px);
+}
+
+.modal-content {
+    background: linear-gradient(145deg, #001e3c, #000000);
+    padding: 30px;
+    border-radius: 25px;
+    border: 2px solid #00ffcc;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(0, 255, 204, 0.3);
+    width: 85%;
+    max-width: 320px;
+}
+
+.profile-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #00ffcc;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.modal-content h2 { 
+    color: #00ffcc; 
+    margin: 0; 
+    font-size: 22px; 
+    letter-spacing: 2px;
+}
+
+.modal-content p { font-size: 14px; color: #aaa; margin-top: 5px; }
+
+.modal-content input {
+    width: 100%;
+    padding: 12px;
+    margin: 25px 0;
+    border-radius: 12px;
+    border: 1px solid #444;
+    background: rgba(255,255,25
+
